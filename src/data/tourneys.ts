@@ -233,4 +233,48 @@ export const tourneys: Tourney[] = [
 			},
 		],
 	},
+	{
+		year: 2027,
+		name: "5 Digit European Cup 2027 Minor League",
+		acronym: "5EC27 ML",
+		format: "4v4",
+		teamsOf: 8,
+		range: "10k - 99.9k",
+		links: {
+			forum: "https://osu.ppy.sh/community/forums/topics/2258351?n=1",
+			sheet:
+				"https://docs.google.com/spreadsheets/d/1a6mnKdNyP-nVkajhaw_F6c3Q64tSpae4E746w1wQwzI/edit?gid=1284045914#gid=1284045914",
+		},
+		teamName: "Spain B",
+		team: [
+			{ id: 12781215, username: "laGmaN", country: "ES" },
+			{ id: 20388417, username: "Erikillo", country: "ES" },
+			{ id: 10771616, username: "EDn", country: "ES" },
+			{ id: 34868836, username: "SooKawa", country: "ES" },
+			{ id: 4638940, username: "Sakuya-", country: "ES" },
+			{ id: 18202514, username: "Agatem", country: "ES" },
+			{ id: 15049805, username: "MeiFTW", country: "ES" },
+			{ id: 21412869, username: "Pinwi_", country: "ES" },
+		],
+		result: {
+			stageFinished: "Ongoing",
+		},
+		rounds: [
+			{
+				name: "Tryouts Low SR",
+				mps: ["https://osu.ppy.sh/community/matches/122175391"],
+				stats:
+					"https://docs.google.com/spreadsheets/d/1sU-VhWi6cAkbsbg1KGAsPWIF3kSSES5mFs9jwSJ3PDI/edit?gid=123759644#gid=123759644",
+			},
+			{
+				name: "Tryouts High SR",
+				mps: [
+					"https://osu.ppy.sh/community/matches/122225596",
+					"https://osu.ppy.sh/community/matches/122228302",
+				],
+				stats:
+					"https://docs.google.com/spreadsheets/d/1sU-VhWi6cAkbsbg1KGAsPWIF3kSSES5mFs9jwSJ3PDI/edit?gid=755396457#gid=755396457",
+			},
+		],
+	},
 ];

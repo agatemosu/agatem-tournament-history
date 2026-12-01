@@ -51,9 +51,7 @@ const yearColor = colors[t.year % colors.length];
 		</div>
 	</td>
 
-	<td class="px-3 py-3 align-top text-neutral-100">
-		{t.range}
-	</td>
+	<td class="px-3 py-3 align-top text-neutral-100">{t.range}</td>
 
 	<td class="px-3 py-3 align-top">
 		<div class="flex flex-col gap-1">
@@ -70,8 +68,12 @@ const yearColor = colors[t.year % colors.length];
 
 	<td class="px-3 py-3 align-top">
 		<div class="flex flex-col gap-1">
-			<span class="text-sm text-neutral-400">Seed {t.result.seed}</span>
-			<span class="font-medium text-neutral-100">{t.result.stageFinished}</span>
+			{t.result.seed && (
+				<span class="text-sm text-neutral-400">Seed {t.result.seed}</span>
+			)}
+			<span class="font-medium text-neutral-100">
+				{t.result.stageFinished}
+			</span>
 		</div>
 	</td>
 

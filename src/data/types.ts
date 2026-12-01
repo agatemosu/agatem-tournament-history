@@ -18,7 +18,7 @@ interface TourneyBase {
 	};
 
 	result: {
-		seed: number;
+		seed?: number;
 		stageFinished: string;
 	};
 

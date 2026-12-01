@@ -9,6 +9,8 @@
 		"astro": "astro",
 		"build": "astro build",
 		"dev": "astro dev",
+		"format": "biome format --write",
+		"format:unsafe": "biome format --write --unsafe",
 		"preview": "astro preview"
 	},
 	"dependencies": {
