@@ -257,6 +257,7 @@ export const tourneys: Tourney[] = [
 			{ id: 21412869, username: "Pinwi_", country: "ES" },
 		],
 		result: {
+			seed: 12,
 			stageFinished: "Ongoing",
 		},
 		rounds: [
@@ -274,6 +275,10 @@ export const tourneys: Tourney[] = [
 				],
 				stats:
 					"https://docs.google.com/spreadsheets/d/1sU-VhWi6cAkbsbg1KGAsPWIF3kSSES5mFs9jwSJ3PDI/edit?gid=755396457#gid=755396457",
+			},
+			{
+				name: "Qualifiers",
+				mps: ["https://osu.ppy.sh/community/matches/122327996"],
 			},
 		],
 	},
